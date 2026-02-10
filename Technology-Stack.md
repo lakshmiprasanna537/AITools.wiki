@@ -15,21 +15,7 @@
       <b>Axios</b>
     </td>
   </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer" width="120"><br>
-      <b>Framer Motion</b>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/react--dropzone-blue?style=for-the-badge&logo=react" width="120"><br>
-      <b>react-dropzone</b>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/react--card--flip-purple?style=for-the-badge&logo=react" width="120"><br>
-      <b>react-card-flip</b>
-    </td>
-  </tr>
-</table>
+  </table>
 
 ## Backend
 
