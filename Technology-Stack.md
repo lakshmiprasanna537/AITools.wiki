@@ -73,17 +73,14 @@
 
 ## Tools
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60"><br>
-      <b>GitHub<br>Version Control</b>
-    </td>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60">
 
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60"><br>
-      <b>GitHub Wiki<br>Documentation</b>
-    </td>
-  </tr>
-</table>
+**GitHub**  
+Version Control
 
+---
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60">
+
+**GitHub Wiki**  
+Documentation
