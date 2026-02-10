@@ -49,3 +49,22 @@
     </td>
   </tr>
 </table>
+## AI & Cloud Services
+
+<table style="border-collapse: collapse; border: none;">
+  <tr>
+    <td align="center" style="border: none; padding: 12px;">
+      <img src="https://img.shields.io/badge/Translation_APIs-blue?style=for-the-badge&logo=googletranslate&logoColor=white"><br>
+      <b>Translation APIs</b>
+    </td>
+    <td align="center" style="border: none; padding: 12px;">
+      <img src="https://img.shields.io/badge/Text_Summarization-purple?style=for-the-badge&logo=openai&logoColor=white"><br>
+      <b>Text Summarization Models</b>
+    </td>
+    <td align="center" style="border: none; padding: 12px;">
+      <img src="https://img.shields.io/badge/Speech_Services-green?style=for-the-badge&logo=googlecloud&logoColor=white"><br>
+      <b>Speech-to-Text & Text-to-Speech</b>
+    </td>
+  </tr>
+</table>
+
