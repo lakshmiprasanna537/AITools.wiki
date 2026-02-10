@@ -65,8 +65,25 @@
 </td>
 
 <td align="center" style="border:none; padding:12px;">
-<img src="https://cdn-icons-png.flaticon.com/512/4149/4149640.png" width="60"><br>
+<img src="https://cdn-icons-png.flaticon.com/512/4149/4149640.png" width="40"><br>
 <b>Speech-to-Text & Text-to-Speech</b>
 </td>
 </tr>
 </table>
+
+## Tools
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60"><br>
+      <b>GitHub<br>Version Control</b>
+    </td>
+
+    <td align="center">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="60"><br>
+      <b>GitHub Wiki<br>Documentation</b>
+    </td>
+  </tr>
+</table>
+
