@@ -50,23 +50,21 @@
   </tr>
 </table>
 
-## AI & Cloud Services
-
 <table style="border-collapse: collapse; border: none;">
-  <tr>
-    <td align="center" style="border: none; padding: 12px;">
-      <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" width="60"><br>
-      <b>Translation APIs</b>
-    </td>
+<tr>
+<td align="center" style="border:none; padding:12px;">
+<img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" width="60"><br>
+<b>Translation APIs</b>
+</td>
 
-    <td align="center" style="border: none; padding: 12px;">
-      <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" width="60"><br>
-      <b>Text Summarization Models</b>
-    </td>
+<td align="center" style="border:none; padding:12px;">
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" width="60"><br>
+<b>Text Summarization Models</b>
+</td>
 
-    <td align="center" style="border: none; padding: 12px;">
-      <img src="https://cdn-icons-png.flaticon.com/512/4149/4149640.png" width="60"><br>
-      <b>Speech-to-Text & Text-to-Speech</b>
-    </td>
-  </tr>
+<td align="center" style="border:none; padding:12px;">
+<img src="https://cdn-icons-png.flaticon.com/512/4149/4149640.png" width="60"><br>
+<b>Speech-to-Text & Text-to-Speech</b>
+</td>
+</tr>
 </table>
