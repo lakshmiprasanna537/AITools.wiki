@@ -7,7 +7,8 @@
       <b>React.js</b>
     </td>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="60"><br>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="60" alt="Tailwind CSS">
+
       <b>Tailwind CSS</b>
     </td>
     <td align="center">
