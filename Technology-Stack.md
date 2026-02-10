@@ -1,30 +1,30 @@
 ## Frontend
 
-<table>
+<table style="border-collapse: collapse; border: none;">
   <tr>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60"><br>
       <b>React.js</b>
     </td>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg" width="60"><br>
       <b>Tailwind CSS</b>
     </td>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/axios/axios-plain.svg" width="60"><br>
       <b>Axios</b>
     </td>
   </tr>
   <tr>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer" width="120"><br>
       <b>Framer Motion</b>
     </td>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://img.shields.io/badge/react--dropzone-blue?style=for-the-badge&logo=react" width="120"><br>
       <b>react-dropzone</b>
     </td>
-    <td align="center">
+    <td align="center" style="border: none; padding: 12px;">
       <img src="https://img.shields.io/badge/react--card--flip-purple?style=for-the-badge&logo=react" width="120"><br>
       <b>react-card-flip</b>
     </td>
